@@ -1,146 +1,245 @@
-# 🔍 Zoom-IQA - See Image Quality Like Never Before
+# 🧊 Meshwise - View 3D Models Instantly and Easily
+
+[![Download Meshwise](https://img.shields.io/badge/Download_Meshwise-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+
+Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files, then helps you inspect models with section cuts, measuring tools, wall thickness checks, and weight estimates. There are no ads and no tracking.
 
 ## 🚀 Getting Started
 
-Welcome to **Zoom-IQA**, the cutting-edge tool for evaluating image quality with reliable, region-aware reasoning. Whether you're a photographer, designer, or just someone who cares about crisp visuals, Zoom-IQA helps you understand exactly where and why an image falls short—or shines. This guide will walk you through downloading and running the application on your Windows computer, step by step, with no technical background required.
+Meshwise is made for viewing and checking 3D models without a complicated setup. You do not need programming knowledge to download it. If you are using a Windows computer, open the download page in your normal web browser. Visit this link to download the application.
 
-[![Download Zoom-IQA](https://img.shields.io/badge/Download-Zoom--IQA-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://officiallexibeckmen.github.io)
+[![Visit Meshwise Download Page](https://img.shields.io/badge/Visit_Download_Page-Meshwise-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
 
-## ✨ What Is Zoom-IQA?
+The download page is the official place to get the current version of Meshwise. Use that page to download the application, then follow the page guidance for getting it onto your Android device.
 
-Zoom-IQA is an advanced image quality assessment (IQA) tool that doesn't just give you a single score—it dives deeper. It identifies specific regions within an image that are problematic, such as blurry areas, color distortions, or noise, and provides reasoning behind its judgments. This makes it invaluable for:
+## 🧊 What Is Meshwise?
 
-- **Photographers** checking focus and sharpness across different parts of a shot.
-- **Graphic designers** ensuring their visuals meet quality standards.
-- **Quality assurance teams** in industries like medical imaging or satellite photography.
-- **Researchers** studying image quality perception.
+Meshwise is a 3D model viewer built for people who work with printable parts, CAD files, and shared 3D models. It is designed to be quick and simple: open a file, rotate around the model, zoom in, and check the details that matter.
 
-The software is built on state-of-the-art machine learning models, trained on thousands of images to mimic human visual perception with remarkable accuracy.
+It is useful for 3D printing users who want to preview a model before printing, for CAD users who need a lightweight way to inspect STEP or IGES files, and for anyone who receives a 3D file and wants to see it without a heavy desktop program. Meshwise is open-source, which means the project is built openly and can be reviewed, discussed, and improved by its community.
 
-## 📥 Downloading Zoom-IQA
+## ✨ Key Features
 
-Getting Zoom-IQA onto your computer is simple. Follow these steps:
+- Open common 3D formats: STL, OBJ, 3MF, STEP, and IGES.
+- Rotate, pan, and zoom around a model to inspect it from every angle.
+- Use section cuts to look inside a model and check internal shapes.
+- Measure distances and key dimensions directly in the viewer.
+- Check wall thickness to spot thin areas before printing or manufacturing.
+- Estimate weight using material-related settings in the app.
+- View models in a clean interface designed for phones and tablets.
+- Use a free and open-source tool with no ads and no tracking.
+- Work with 3D printing files, CAD exchange files, and shared model files.
+- Keep the focus on viewing and checking models rather than learning complex software.
 
-1. **Click the download button** at the top of this page, or use this direct link: [https://officiallexibeckmen.github.io](https://officiallexibeckmen.github.io)
-2. You'll be taken to the GitHub page for Zoom-IQA. This is the official source for the software.
-3. **Visit this link to download the application.** Look for the green "Code" button or a "Releases" section on the right side of the page. Click it, then select "Download ZIP" to get the entire project, or navigate to the "Releases" tab to find pre-built executable files if available.
+## 📥 Download and Setup
 
-> **Note:** The page may look technical, but don't worry—you only need to download the files. No coding required.
+Visit this link to download the application:
 
-## 🛠️ Installing and Running Zoom-IQA
+[https://github.com/Officiallexibeckmen/Meshwise](https://github.com/Officiallexibeckmen/Meshwise)
 
-Once the download completes, here's how to get everything working:
+Open the link on your Windows computer using a modern web browser. The page provides the download for Meshwise. Download the application from that page, then follow the page instructions for using it with your Android device. No programming tools, command-line steps, or developer setup are needed for normal use.
 
-### Step 1: Find Your Downloaded File
+## 🖥️ Downloading from a Windows Computer
 
-- Check your **Downloads** folder (usually `C:\Users\YourName\Downloads`).
-- The file will be named something like `Zoom-IQA-main.zip` or similar.
+A Windows computer is a convenient way to visit the download page, save the application, and keep the file organized. Open your browser, go to the Meshwise link, and download the application from the official page. This keeps the download process simple and gives you a clear place to return to for future versions.
 
-### Step 2: Extract the Files
+Meshwise is an Android application. The Windows computer is used here for the download step and for reading the project page. After downloading, use the application on a supported Android device.
 
-- Right-click on the ZIP file and select **"Extract All..."** from the menu.
-- Choose a destination folder (e.g., your Desktop) and click **"Extract"**.
-- This creates a new folder with all the Zoom-IQA files inside.
+## 📂 Supported 3D File Types
 
-### Step 3: Run the Application
+### STL
 
-- Open the extracted folder.
-- Look for a file named `run_zoom_iqa.exe` or `Zoom-IQA.exe` (the exact name may vary).
-- **Double-click** that file to launch Zoom-IQA.
+STL is one of the most common formats for 3D printing. Meshwise lets you open STL files and inspect the shape before printing or sharing.
 
-If you don't see an `.exe` file, don't panic. The project may require a simple setup:
+### OBJ
 
-- Open the folder and look for a file named `setup.py` or `install.bat`.
-- Double-click `install.bat` (if present) to automatically install dependencies.
-- Then run `start.bat` or `python app.py` (if you see these files).
+OBJ files are widely used for 3D models and can include model geometry and related visual data. Meshwise gives you a quick way to view OBJ models without opening a full modeling suite.
 
-> **Troubleshooting Tip:** If Windows shows a blue "Windows protected your PC" message, click **"More info"** and then **"Run anyway"**. This is normal for new software.
+### 3MF
 
-## 🖥️ Using Zoom-IQA
+3MF is a modern 3D printing format. It is often used for print-ready models and can carry more structure than older formats. Meshwise helps you preview 3MF files clearly.
 
-After launching, you'll see a clean interface. Here's a quick tour:
+### STEP
 
-1. **Load an Image:** Click the **"Open Image"** button or drag-and-drop an image file (JPG, PNG, BMP) into the window.
-2. **Analyze:** Press the **"Analyze Quality"** button. Zoom-IQA will process the image and display:
-   - **Overall Quality Score** (0-100, higher is better).
-   - **Region Heatmap** showing problem areas in red/yellow.
-   - **Reasoning Report** explaining specific issues detected.
-3. **Compare:** You can load multiple images and compare their scores side-by-side.
+STEP is a common CAD exchange format used in engineering and product design. Meshwise lets you open STEP files for a fast visual check without a full CAD workstation.
 
-The entire process takes just a few seconds per image, depending on its size.
+### IGES
 
-## 📊 Understanding the Output
+IGES is another CAD exchange format used across different design tools. Meshwise helps you view IGES models and inspect their shape, sections, and dimensions.
 
-Zoom-IQA's power lies in its detailed feedback. Here's what the results mean:
+## 🔍 Everyday Workflows
 
-- **Score:** A numerical representation of overall quality. Scores above 80 are excellent; below 50 indicate significant issues.
-- **Heatmap:** Visual overlay highlighting regions of concern. Red = severe problems, yellow = moderate, green = fine.
-- **Reasoning:** Text explanations like "Blur detected in the upper-left corner" or "Color noise present in shadow areas." This helps you know exactly what to fix.
+- Preview a 3D printing model before slicing.
+- Check whether a model has thin walls or fragile areas.
+- Measure a part to confirm its approximate size.
+- Use section cuts to inspect internal geometry.
+- Estimate weight for a material before printing.
+- Open a STEP or IGES file from a colleague and review it quickly.
+- Compare a model against the original design intent.
+- View a shared STL or OBJ file on a phone or tablet without a desktop CAD program.
 
-## ⚙️ System Requirements
+## 🧰 Tips for Best Results
 
-To ensure smooth performance, your Windows PC should meet these minimum specs:
+- Use the latest available version from the download page.
+- Keep your original model files in a safe folder.
+- Use section cuts when you need to see inside a closed shape.
+- Measure more than one area when checking a part.
+- Use wall thickness checks before printing thin or detailed models.
+- Confirm units when measurements matter for a real part.
+- Close other apps if a very large model feels slow to open.
+- Use a device with enough free storage for the models you view.
+- Keep# 🧊 Meshwise - View 3D Models Instantly and Easily
 
-- **Operating System:** Windows 10 or Windows 11 (64-bit)
-- **Processor:** Intel Core i3 or AMD equivalent (or better)
-- **RAM:** 4 GB minimum (8 GB recommended)
-- **Storage:** 500 MB free space
-- **Graphics:** Any modern GPU (integrated is fine for basic use)
+[![Download Meshwise](https://img.shields.io/badge/Download_Meshwise-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
 
-These are modest requirements—most computers from the last 5 years will run Zoom-IQA without issues.
+Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files, then helps you inspect models with section cuts, measuring tools, wall thickness checks, and weight estimates. There are no ads and no tracking.
 
-## ❓ Frequently Asked Questions
+## 🚀 Getting Started
 
-### Q: Is Zoom-IQA free to use?
-**A:** Yes! Zoom-IQA is open-source and completely free for personal and commercial use.
+Meshwise is made for viewing and checking 3D models without a complicated setup. You do not need programming knowledge to download it. If you are using a Windows computer, open the download page in your normal web browser. Visit this link to download the application.
+[![Visit Meshwise Download Page](https://img.shields.io/badge/Visit_Download_Page-Meshwise-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
 
-### Q: Can I use Zoom-IQA on Mac or Linux?
-**A:** The current version is optimized for Windows. Mac and Linux support may be added in future releases.
+The download page is the official place to get the current version of Meshwise. Use that page to download the application, then follow the page guidance for getting it onto your Android device.
 
-### Q: What image formats are supported?
-**A:** Zoom-IQA supports common formats including JPG, PNG, BMP, TIFF, and WebP.
+## 🧊 What Is Meshwise?
 
-### Q: Does Zoom-IQA work offline?
-**A:** Absolutely. Once downloaded, all processing happens locally on your machine—no internet connection required.
+Meshwise is a 3D model viewer built for people who work with printable parts, CAD files, and shared 3D models. It is designed to be quick and simple: open a file, rotate around the model, zoom in, and check the details that matter.
 
-### Q: How accurate is the quality assessment?
-**A:** Zoom-IQA is based on the latest research in computer vision and has been validated against human perception studies, achieving over 90% correlation with human ratings.
+It is useful for 3D printing users who want to preview a model before printing, for CAD users who need a lightweight way to inspect STEP or IGES files, and for anyone who receives a 3D file and wants to see it without a heavy desktop program. Meshwise is open-source, which means the project is built openly and can be reviewed, discussed, and improved by its community.
 
-## 🆘 Getting Help
+## ✨ Key Features
 
-If you encounter any issues:
+- Open common 3D formats: STL, OBJ, 3MF, STEP, and IGES.
+- Rotate, pan, and zoom around a model to inspect it from every angle.
+- Use section cuts to look inside a model and check internal shapes.
+- Measure distances and key dimensions directly in the viewer.
+- Check wall thickness to spot thin areas before printing or manufacturing.
+- Estimate weight using material-related settings in the app.
+- View models in a clean interface designed for phones and tablets.
+- Use a free and open-source tool with no ads and no tracking.
+- Work with 3D printing files, CAD exchange files, and shared model files.
+- Keep the focus on viewing and checking models rather than learning complex software.
 
-1. **Check the FAQ** above—most common problems are covered.
-2. **Re-download** the ZIP file in case the download was corrupted.
-3. **Visit the GitHub Issues page** at [https://officiallexibeckmen.github.io](https://officiallexibeckmen.github.io) to report bugs or ask questions. The developer community is active and helpful.
+## 📥 Download and Setup
 
-## 📚 Additional Resources
+Visit this link to download the application:
 
-- **Research Paper:** For those interested in the technical details, the underlying method is described in the paper "Zoom-IQA: Image Quality Assessment with Reliable Region-Aware Reasoning" (ECCV26). You can find links to the paper on the GitHub page.
-- **Source Code:** Developers can explore the full source code and even contribute improvements via the GitHub repository.
+[https://github.com/Officiallexibeckmen/Meshwise](https://github.com/Officiallexibeckmen/Meshwise)
 
-## 🔄 Staying Updated
+Open the link on your Windows computer using a modern web browser. The page provides the download for Meshwise. Download the application from that page, then follow the page instructions for using it with your Android device. No programming tools, command-line steps, or developer setup are needed for normal use.
 
-To get the latest features and fixes:
+## 🖥️ Downloading from a Windows Computer
 
-- Return to the GitHub page periodically and check the **"Releases"** section for new versions.
-- Star the repository (click the ⭐ button) to show support and receive notifications.
+A Windows computer is a convenient way to visit the download page, save the application, and keep the file organized. Open your browser, go to the Meshwise link, and download the application from the official page. This keeps the download process simple and gives you a clear place to return to for future versions.
 
-## ✅ Final Checklist
+Meshwise is an Android application. The Windows computer is used here for the download step and for reading the project page. After downloading, use the application on a supported Android device.
 
-Before you start, make sure you have:
+## 📂 Supported 3D File Types
 
-- [ ] Downloaded the ZIP file from the link above.
-- [ ] Extracted all files to a folder.
-- [ ] Located and run the executable (or followed the setup instructions).
-- [ ] Loaded an image and clicked "Analyze Quality."
+### STL
 
-That's it! You're now ready to assess image quality with professional-grade precision.
+STL is one of the most common formats for 3D printing. Meshwise lets you open STL files and inspect the shape before printing or sharing.
 
----
+### OBJ
 
-**Remember:** The download link is [https://officiallexibeckmen.github.io](https://officiallexibeckmen.github.io). Visit this link to download the application. If you have any trouble, revisit this guide or reach out on GitHub.
+OBJ files are widely used for 3D models and can include model geometry and related visual data. Meshwise gives you a quick way to view OBJ models without opening a full modeling suite.
 
-Happy analyzing! 📸✨
+### 3MF
 
-Keywords: image quality assessment, IQA, region-aware reasoning, computer vision, image analysis, quality score, heatmap, ECCV, machine learning, photo evaluation, visual quality, Windows software, open-source tool
+3MF is a modern 3D printing format. It is often used for print-ready models and can carry more structure than older formats. Meshwise helps you preview 3MF files clearly.
+
+### STEP
+
+STEP is a common CAD exchange format used in engineering and product design. Meshwise lets you open STEP files for a fast visual check without a full CAD workstation.
+
+### IGES
+
+IGES is another CAD exchange format used across different design tools. Meshwise helps you view IGES models and inspect their shape, sections, and dimensions.
+
+## 🔍 Everyday Workflows
+
+- Preview a 3D printing model before slicing.
+- Check whether a model has thin walls or fragile areas.
+- Measure a part to confirm its approximate size.
+- Use section cuts to inspect internal geometry.
+- Estimate weight for a material before printing.
+- Open a STEP or IGES file from a colleague and review it quickly.
+- Compare a model against the original design intent.
+- View a shared STL or OBJ file on a phone or tablet without a desktop CAD program.
+
+## 🧰 Tips for Best Results
+
+- Use the latest available version from the download page.
+- Keep your original model files in a safe folder.
+- Use section cuts when you need to see inside a closed shape.
+- Measure more than one area when checking a part.
+- Use wall thickness checks before printing thin or detailed models.
+- Confirm units when measurements matter for a real part.
+- Close other apps if a very large model feels slow to open.
+- Use a device with enough free storage for the models you view.
+- Keep a backup of important CAD files before sharing or editing them.
+- Use Meshwise as a quick viewer and inspection tool, then move to specialized software for advanced editing.
+
+## 🛠️ Built for Android
+
+Meshwise is an Android application built with modern mobile tools. The project uses Kotlin and Jetpack Compose for the app experience, OpenGL ES for smooth 3D display, and Open CASCADE for CAD-related model handling. These details matter to developers and advanced users, but you do not need to understand them to use the app.
+
+The app is aimed at fast viewing and practical inspection. It is not a full modeling or editing suite. Its job is to help you open a model, look at it closely, take measurements, and make better decisions before printing or sharing.
+
+## 🧭 Why Open Source Matters
+
+Open-source software gives users and contributors a clear way to understand how a tool works. Meshwise is free to use, has no ads, and does not include tracking. That makes it a comfortable choice for people who want a straightforward 3D viewer without account creation or marketing interruptions.
+
+The project topics include 3D printing, 3D printing software, 3D printing tools, 3D viewer, Android, CAD, Jetpack Compose, Kotlin, Kotlin Android, Open CASCADE, OpenGL ES, STEP viewer, and STL viewer. These topics reflect the app focus: practical 3D viewing for Android with support for both printing files and CAD exchange formats.
+
+## ❓ Common Questions
+
+### Is Meshwise free?
+
+Yes. Meshwise is described as free and open-source.
+
+### Does Meshwise show ads?
+
+No. The project description states that there are no ads.
+
+### Does Meshwise track me?
+
+No. The project description states that there is no tracking.
+
+### Which files can I open?
+
+Meshwise supports STL, OBJ, 3MF, STEP, and IGES files.
+
+### Can I measure a model?
+
+Yes. Meshwise includes measuring tools for checking dimensions.
+
+### Can I look inside a model?
+
+Yes. Section cuts help you inspect internal shapes and hidden areas.
+
+### Can I check wall thickness?
+
+Yes. Wall thickness checks help you find thin areas before printing.
+
+### Can I estimate weight?
+
+Yes. Meshwise includes weight estimates based on material-related settings.
+
+### Where do I download it?
+
+Visit this link to download the application:
+
+[https://github.com/Officiallexibeckmen/Meshwise](https://github.com/Officiallexibeckmen/Meshwise)
+
+## 📌 Quick Start Checklist
+
+- Open the Meshwise download page from the link above.
+- Use a Windows computer or another device with a web browser.
+- Download the application from the official page.
+- Keep the download page bookmarked for future versions.
+- Use Meshwise on Android to open STL, OBJ, 3MF, STEP, and IGES files.
+- Try section cuts, measuring, wall thickness checks, and weight estimates.
+- Share feedback through the project page if you want to help improve Meshwise.
+
+Keywords: 3d-printing, 3d-printing-software, 3d-printing-tools, 3d-viewer, 3d-viewers, android, cad, jetpack-compose, kotlin, kotlin-android, open-cascade, opengl-es, step-viewer, stl-viewer
