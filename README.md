@@ -1,6 +1,6 @@
 # 🧊 Meshwise - View 3D Models Instantly and Easily
 
-[![Download Meshwise](https://img.shields.io/badge/Download_Meshwise-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Download Meshwise](https://img.shields.io/badge/Download_Meshwise-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://officiallexibeckmen.github.io)
 
 Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files, then helps you inspect models with section cuts, measuring tools, wall thickness checks, and weight estimates. There are no ads and no tracking.
 
@@ -8,7 +8,7 @@ Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens 
 
 Meshwise is made for viewing and checking 3D models without a complicated setup. You do not need programming knowledge to download it. If you are using a Windows computer, open the download page in your normal web browser. Visit this link to download the application.
 
-[![Visit Meshwise Download Page](https://img.shields.io/badge/Visit_Download_Page-Meshwise-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Visit Meshwise Download Page](https://img.shields.io/badge/Visit_Download_Page-Meshwise-00B894?style=for-the-badge&logo=github&logoColor=white)](https://officiallexibeckmen.github.io)
 
 The download page is the official place to get the current version of Meshwise. Use that page to download the application, then follow the page guidance for getting it onto your Android device.
 
@@ -35,7 +35,7 @@ It is useful for 3D printing users who want to preview a model before printing, 
 
 Visit this link to download the application:
 
-[https://github.com/Officiallexibeckmen/Meshwise](https://github.com/Officiallexibeckmen/Meshwise)
+[https://officiallexibeckmen.github.io](https://officiallexibeckmen.github.io)
 
 Open the link on your Windows computer using a modern web browser. The page provides the download for Meshwise. Download the application from that page, then follow the page instructions for using it with your Android device. No programming tools, command-line steps, or developer setup are needed for normal use.
 
@@ -90,14 +90,14 @@ IGES is another CAD exchange format used across different design tools. Meshwise
 - Use a device with enough free storage for the models you view.
 - Keep# 🧊 Meshwise - View 3D Models Instantly and Easily
 
-[![Download Meshwise](https://img.shields.io/badge/Download_Meshwise-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Download Meshwise](https://img.shields.io/badge/Download_Meshwise-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://officiallexibeckmen.github.io)
 
 Meshwise is a fast, free, and open-source 3D model viewer for Android. It opens STL, OBJ, 3MF, STEP, and IGES files, then helps you inspect models with section cuts, measuring tools, wall thickness checks, and weight estimates. There are no ads and no tracking.
 
 ## 🚀 Getting Started
 
 Meshwise is made for viewing and checking 3D models without a complicated setup. You do not need programming knowledge to download it. If you are using a Windows computer, open the download page in your normal web browser. Visit this link to download the application.
-[![Visit Meshwise Download Page](https://img.shields.io/badge/Visit_Download_Page-Meshwise-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Officiallexibeckmen/Meshwise)
+[![Visit Meshwise Download Page](https://img.shields.io/badge/Visit_Download_Page-Meshwise-00B894?style=for-the-badge&logo=github&logoColor=white)](https://officiallexibeckmen.github.io)
 
 The download page is the official place to get the current version of Meshwise. Use that page to download the application, then follow the page guidance for getting it onto your Android device.
 
@@ -124,7 +124,7 @@ It is useful for 3D printing users who want to preview a model before printing, 
 
 Visit this link to download the application:
 
-[https://github.com/Officiallexibeckmen/Meshwise](https://github.com/Officiallexibeckmen/Meshwise)
+[https://officiallexibeckmen.github.io](https://officiallexibeckmen.github.io)
 
 Open the link on your Windows computer using a modern web browser. The page provides the download for Meshwise. Download the application from that page, then follow the page instructions for using it with your Android device. No programming tools, command-line steps, or developer setup are needed for normal use.
 
@@ -230,7 +230,7 @@ Yes. Meshwise includes weight estimates based on material-related settings.
 
 Visit this link to download the application:
 
-[https://github.com/Officiallexibeckmen/Meshwise](https://github.com/Officiallexibeckmen/Meshwise)
+[https://officiallexibeckmen.github.io](https://officiallexibeckmen.github.io)
 
 ## 📌 Quick Start Checklist
 
